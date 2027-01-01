@@ -38,7 +38,6 @@ pub enum Command {
     Login(AccountAddArgs),
 
     #[command(about = "Manage named Gmail accounts", alias = "accounts")]
-
     Account {
         #[command(subcommand)]
         command: AccountCommand,

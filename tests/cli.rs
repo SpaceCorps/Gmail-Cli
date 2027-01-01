@@ -777,4 +777,3 @@ fn test_login_subcommand() {
     let stdout = String::from_utf8_lossy(&output.stdout);
     assert!(stdout.contains("Log in to a Google account and store its credentials"));
 }
-
